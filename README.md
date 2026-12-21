@@ -1,5 +1,10 @@
 # Basquet API
 
+- **API (Vercel):** https://basquet-api.vercel.app/api
+- **Frontend (Vercel):** https://basquet-web.vercel.app
+- **Repositorio del frontend:** https://github.com/FalconeRenzo2am/basquet-web
+- **Usuario de prueba:** `admin@basquet.com` / `Admin1234`
+
 API REST de la tienda de camisetas de básquet. Trabajo final de Metodologías y Desarrollo Web.
 
 **Stack:** Node.js, Express, MongoDB (Atlas), Mongoose, Joi, JWT (jsonwebtoken) y bcryptjs.
@@ -52,6 +57,6 @@ Todas las respuestas tienen la forma `{ message, error, data }`.
 3. Cargar las variables de entorno (`MONGO_URI`, `JWT_SECRET`, `CLIENT_URL`, `JWT_EXPIRES_IN`).
 4. En MongoDB Atlas: *Network Access → Add IP Address → Allow access from anywhere* (`0.0.0.0/0`), porque Vercel no tiene IP fija.
 5. Ejecutar `npm run seed` una vez desde tu computadora, con el `.env` apuntando a Atlas.
-6. Probar `https://TU-API.vercel.app/api/camisetas`.
+6. Probar `https://basquet-api.vercel.app/api/camisetas`.
 
 `api/index.js` exporta la app de Express como función serverless y `vercel.json` redirige todas las rutas hacia ella.
